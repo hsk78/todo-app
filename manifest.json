@@ -1,0 +1,19 @@
+{
+  "name": "오늘의 할 일 - 스마트 할 일 관리",
+  "short_name": "오늘의 할 일",
+  "description": "중요한 일에 집중하고 성취감을 기록하는 할 일 관리 앱",
+  "start_url": "/preview.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#eef2ff",
+  "theme_color": "#4f46e5",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
